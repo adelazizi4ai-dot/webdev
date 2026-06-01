@@ -1,0 +1,412 @@
+
+
+M  V  P     S  P  E  C  I  F  I  C  A  T  I  O  N
+Atelier
+Aureum
+Website MVP Specification
+
+Luxury Handcrafted Jewelry Brand
+Version 1.0  |  June 2026
+Confidential
+
+Crafted to Last. Designed to Belong.
+ 
+Table of Contents
+
+1. Executive Summary	1
+2. Brand & Product Context	2
+2.1 Brand Identity	2
+2.2 Product Catalog	2
+2.3 Target Audience	3
+3. Sitemap & Information Architecture	3
+3.1 Primary Sitemap	3
+3.2 Navigation Design Principles	4
+3.3 URL Structure	4
+4. Page Structure & Section Hierarchy	4
+4.1 Homepage	5
+4.2 About Page	5
+4.3 Collections Page	5
+4.4 Bespoke Page	6
+4.5 Journal (Blog)	6
+4.6 Contact Page	6
+4.6.1 Consultation Form Fields	7
+4.6.2 Appointment Booking	7
+4.6.3 FAQ Section	7
+4.7 Shared Components	7
+5. User Journeys	8
+5.1 Primary Journey: Discovery to Consultation	8
+5.2 Secondary Journey: Research to Trust	8
+5.3 Tertiary Journey: Direct Contact	8
+5.4 Mobile-Specific Journey	9
+5.5 Multilingual Journey	9
+6. Content Requirements	9
+6.1 Content Matrix	9
+6.2 Copywriting Standards	10
+6.3 Visual Asset Requirements	10
+6.4 Multilingual Content Strategy	10
+7. Visual Direction & Design System	11
+7.1 Visual Style Definition	11
+7.2 Color Palette	11
+7.3 Typography System	11
+7.4 Spacing & Layout Grid	11
+7.5 Imagery Guidelines	12
+7.6 Animation & Interaction	12
+8. Technical Architecture	12
+8.1 Technology Stack	12
+8.2 RTL Support Architecture	13
+8.3 Content Model	13
+8.4 Performance Requirements	13
+8.5 SEO Strategy	13
+9. Future Scalability Considerations	14
+9.1 Phase 2: E-Commerce Integration (12-18 Months)	14
+9.2 Phase 2: User Account System	14
+9.3 Phase 3: Ring Configurator	14
+9.4 Scalable Content Architecture	15
+9.5 Market Expansion	15
+10. Implementation Roadmap	15
+10.1 Timeline Overview	15
+10.2 Phase 1: Foundation (Weeks 1-2)	16
+10.3 Phase 2: Core Pages (Weeks 3-6)	16
+10.4 Phase 3: Content & Integration (Weeks 7-9)	16
+10.5 Phase 4: QA & Launch (Weeks 10-12)	16
+11. Risk Analysis & Mitigation	17
+11.1 Critical Risks	17
+11.2 Risk Mitigation Details	17
+11.3 Assumptions Requiring Validation	18
+
+Right-click the Table of Contents and select “Update Field” to refresh page numbers.
+ 
+ 
+1. Executive Summary
+This document defines the Minimum Viable Product (MVP) specification for the Atelier Aureum luxury handcrafted jewelry website. Atelier Aureum is a third-generation master jeweler brand that combines traditional handcrafting techniques with contemporary aesthetics to produce one-of-a-kind pieces. The brand operates at the intersection of heritage and modernity, serving discerning clients across Iran, the Persian Gulf states, and Europe.
+The website is not an e-commerce platform in its current phase. Its primary objective is to establish trust, showcase craftsmanship, communicate artistic value, and convert visitors into consultation requests. The MVP must convey luxury, authenticity, and exclusivity through every interaction, visual element, and content piece, while supporting three languages with two distinct writing directions: Persian (RTL), Arabic (RTL), and English (LTR).
+Key design and technical decisions for the MVP include: a luxury editorial minimalist visual direction with generous white space and gallery-like presentation; a deep black and matte gold color palette reflecting the brand identity; a headless CMS architecture for future scalability; and a consultation form as the primary conversion mechanism. The specification also addresses future e-commerce integration (Phase 2, 12-18 months post-launch), user account systems, and an online ring configurator, ensuring the architecture supports growth without requiring fundamental reconstruction.
+2. Brand & Product Context
+2.1 Brand Identity
+Atelier Aureum was founded by a third-generation master jeweler with the vision of merging traditional handcrafting art with contemporary design sensibility. Every piece is conceived as a unique work of art rather than a mass-produced commodity. The brand name derives from the Latin “Aureum,” meaning golden, reinforcing the connection to precious metals and timeless value.
+Tagline: Crafted to Last. Designed to Belong. This tagline encapsulates the dual promise of enduring quality and personal resonance — each piece is built to endure generations while feeling intimately personal to its owner.
+Brand Personality: Dignified, Artistic, Calm, Precise, Trustworthy, Enduring. The brand speaks softly but carries immense weight. It does not shout for attention; it commands it through restraint and mastery.
+2.2 Product Catalog
+The product range spans six primary categories, with a 60/40 split between custom commissions and ready-to-wear collections. Custom pieces represent the heart of the brand, where clients collaborate directly with the artisan to bring their vision to life. Ready collections serve as entry points for new clients and showcase the artisan’s signature style.
+Category	Description	Delivery Time
+Custom Rings	Bespoke designs created in collaboration with the client	3–6 weeks
+Engagement Rings	Curated and custom engagement ring designs	3–6 weeks
+Wedding Bands	Hand-forged bands in gold, rose gold, white gold, platinum	3–6 weeks
+Necklaces	Statement and everyday pieces, limited production	3–6 weeks
+Bracelets	Artisan bracelets with precious stones	3–6 weeks
+Ready Collections	Signature pieces from seasonal collections	3–7 days
+
+Materials: 18K Gold, White Gold, Rose Gold, Platinum
+Stones: Diamonds, Rubies, Emeralds, Sapphires
+Competitive Advantage: Fully handmade, limited production, exclusive designs, quality-first approach over volume production.
+2.3 Target Audience
+The primary audience consists of quality-conscious, brand-aware individuals aged 28 to 60, with upper-middle to very high income levels. They are emotionally driven in their purchases but intellectually discerning, seeking authenticity, provenance, and craftsmanship rather than mere brand logos. They value the story behind each piece as much as the piece itself.
+Attribute	Detail
+Age Range	28–60 years
+Income Level	Upper-middle to very high
+Lifestyle	Art-oriented, quality-focused, brand-conscious
+Buying Behavior	Emotionally driven but informed
+Language Split	Persian 60%, Arabic 25%, English 15%
+Geographic Focus	Iran, UAE, Qatar, Oman, Europe
+Acquisition Channels	Instagram, Word-of-mouth, Google Search, Exhibitions
+Key Concerns	Stone authenticity, Build quality, Brand trust, After-sales service
+3. Sitemap & Information Architecture
+3.1 Primary Sitemap
+The sitemap is designed to mirror the customer journey: from initial discovery and brand awareness, through exploration of products and craftsmanship, to trust-building and ultimately conversion via the consultation form. Every page serves a strategic purpose in moving the visitor closer to a consultation request. The architecture is intentionally flat (maximum 3 levels deep) to minimize friction and ensure that any piece of information is reachable within two clicks from the homepage.
+Level 1	Level 2	Level 3
+Home	—	—
+About	Our Story	—
+	The Artisan	—
+	Atelier	—
+Collections	All Collections	—
+		Individual Collection Page
+		Individual Product Page
+Bespoke	Custom Design Process	—
+	Start Your Commission	—
+Journal	All Articles	—
+		Individual Article Page
+Contact	Consultation Request	—
+	Book Appointment	—
+	FAQ	—
+Legal	Privacy Policy	—
+	Terms of Use	—
+
+3.2 Navigation Design Principles
+The navigation system follows three core principles. First, progressive disclosure: the homepage reveals the brand story and showcases hero products, while deeper layers provide increasing detail about craftsmanship, materials, and process. Second, contextual calls-to-action: every page includes at least one pathway to the consultation form, positioned at natural decision points where visitor interest peaks. Third, language-aware routing: the language switcher is persistent and accessible from every page, and switching languages preserves the user’s current page context rather than redirecting to the homepage.
+The main navigation includes six top-level items: Home, About, Collections, Bespoke, Journal, and Contact. On mobile devices, the navigation collapses into a full-screen overlay menu with generous touch targets, maintaining the luxury feel through animation and spacing rather than cramming items into a compact hamburger menu. The language switcher appears as a persistent element in the header, displaying the current language with a dropdown for alternatives.
+3.3 URL Structure
+URLs follow a clean, hierarchical pattern using the language prefix system. Each language version has its own URL path to support SEO, bookmarking, and sharing. Product and collection URLs use descriptive slugs rather than IDs to reinforce the editorial feel and improve search engine visibility across all target markets.
+Page	URL Pattern (English)	URL Pattern (Persian)
+Home	/en	/fa
+About	/en/about	/fa/about
+Collections	/en/collections	/fa/collections
+Collection Detail	/en/collections/[slug]	/fa/collections/[slug]
+Product Detail	/en/collections/[slug]/[product]	/fa/collections/[slug]/[product]
+Bespoke	/en/bespoke	/fa/bespoke
+Journal	/en/journal	/fa/journal
+Article	/en/journal/[slug]	/fa/journal/[slug]
+Contact	/en/contact	/fa/contact
+FAQ	/en/faq	/fa/faq
+Privacy	/en/privacy	/fa/privacy
+4. Page Structure & Section Hierarchy
+4.1 Homepage
+The homepage is the single most critical page of the MVP. It must accomplish five objectives within seconds: establish the luxury positioning, communicate the brand essence, showcase the artistry, build immediate trust, and provide a clear pathway to consultation. The page uses a long-scroll editorial format with distinct sections, each serving a specific psychological and informational purpose.
+Section	Purpose	Key Elements
+Hero	First impression, brand statement	Full-viewport image/video, brand name, tagline, primary CTA
+Brand Story Teaser	Emotional connection, heritage	Concise narrative (2-3 sentences), link to full About page
+Featured Collection	Visual showcase, product discovery	3-4 hero product images, collection name, subtle CTA
+Craftsmanship Highlight	Trust-building, differentiation	Process image/video, 3 key craftsmanship pillars
+Testimonials	Social proof, trust reinforcement	2-3 client quotes, minimal attribution
+Bespoke Introduction	Custom service awareness	Process overview, link to Bespoke page, secondary CTA
+Journal Preview	Content depth, SEO value	2-3 latest article cards with images
+Footer	Navigation, contact, legal	Full sitemap links, social icons, contact info, legal links
+
+The Hero section deserves special attention as it sets the entire tone. It should feature a full-viewport background with either a high-resolution product image or a short looping video showing the artisan at work. The brand name appears in the center or left-aligned with generous letter spacing. The tagline appears below in a lighter weight. A single CTA button, styled in matte gold on deep black, reads “Request a Consultation” (or equivalent in each language). On scroll, the hero transitions smoothly into the brand story section.
+4.2 About Page
+The About page transforms the brand from an abstraction into a human story. It must answer three questions: Who is behind this brand? Why should I trust them? What makes them different? The page is structured as a narrative journey rather than a corporate biography, maintaining the editorial luxury feel throughout.
+Section	Purpose	Key Elements
+Hero Banner	Set emotional tone	Atelier/workspace image, page title
+Our Story	Heritage narrative, founding vision	Long-form text with editorial images, timeline optional
+The Artisan	Humanize the brand, build trust	Portrait, biography, philosophy quote
+The Atelier	Physical credibility, workshop transparency	Workshop photos, workspace description
+Certifications	Objective trust signals	Stone authenticity certificates, association memberships
+CTA Section	Drive to consultation	Bespoke or consultation CTA
+4.3 Collections Page
+The Collections page serves as the product discovery hub. Given the estimated 20-30 products across 2-4 collections, the page must balance comprehensive browsing with editorial curation. Unlike traditional e-commerce grid layouts, this page employs an editorial magazine format that elevates each collection into a visual story rather than a catalog listing.
+Section	Purpose	Key Elements
+Collection Overview	Curated entry into each collection	Large hero image per collection, name, short description, link
+Product Grid	Browse individual pieces	Clean grid with generous spacing, hover reveals detail, no prices
+Filter Bar	Narrow by category	Minimal filters: Type, Stone, Metal (not price)
+
+Each Individual Product Page is designed as a focused editorial spread rather than a typical product detail page. The layout features a large hero image at the top, followed by the product name and a poetic description that emphasizes the craftsmanship and story rather than specifications. Below, a gallery of 3-5 detailed images showcases the piece from multiple angles and macro close-ups. Material and stone information is presented elegantly, not as a spec sheet. A prominent “Inquire About This Piece” CTA connects directly to the consultation form with the product pre-selected.
+4.4 Bespoke Page
+The Bespoke page is arguably the most commercially important page of the MVP, as custom commissions represent 60% of the business. This page must accomplish something subtle: it must make the visitor feel that commissioning a custom piece is not just accessible but deeply personal and rewarding. It must demystify the process while maintaining the mystique of luxury craftsmanship.
+Section	Purpose	Key Elements
+Hero	Set aspirational tone	Custom piece in progress image, headline
+Process Overview	Demystify the custom journey	4-step visual timeline: Vision, Design, Creation, Delivery
+Collaboration Details	Explain client participation	What to expect, time investment, consultation format
+Timeline & Delivery	Set realistic expectations	3-6 weeks timeline, milestone checkpoints
+Past Commissions	Social proof through examples	3-4 anonymized case studies with images
+Start Your Commission CTA	Primary conversion point	Consultation form with “Custom Piece” pre-selected
+4.5 Journal (Blog)
+The Journal serves dual purposes: it provides SEO value through content marketing and it reinforces the brand’s authority in craftsmanship and gemstone knowledge. Articles are categorized into four themes: Ring Selection Guides, Gemstone Education, Craftsmanship Stories, and Product Stories. The design follows an editorial magazine layout with large feature images and elegant typography, avoiding the common blog format that feels disconnected from luxury positioning.
+Section	Purpose	Key Elements
+Featured Article	Lead with strongest content	Full-width hero image, title, excerpt, read more
+Article Grid	Browse all articles	Card-based layout, category tags, date
+Category Filter	Navigate by interest	Filter by 4 content themes
+Sidebar CTA	Drive conversion from content	Compact consultation CTA
+4.6 Contact Page
+The Contact page consolidates all conversion mechanisms into a single, well-organized interface. It is the destination that every other page on the site is designed to lead toward. The page includes three key components: the consultation request form, the appointment booking interface, and a FAQ section that addresses common concerns before they become barriers to contact.
+4.6.1 Consultation Form Fields
+Field	Type	Required	Notes
+Full Name	Text Input	Yes	Placeholder text in each language
+Email	Email Input	Yes	With validation
+Phone Number	Tel Input	Yes	With country code selector
+Country	Dropdown	Yes	Pre-populated based on language
+Product Interest	Dropdown	Yes	Custom Ring, Engagement Ring, Wedding Band, Necklace, Bracelet, Other
+Approximate Budget	Range Selector	No	Discrete ranges, not specific numbers
+Description	Textarea	No	Open-ended, 500 char max
+Preferred Contact Method	Radio	Yes	Phone, WhatsApp, Video Call
+
+4.6.2 Appointment Booking
+The booking interface allows visitors to schedule a phone or online video consultation directly from the website. The MVP uses a simple form-based approach (select date, select time slot, select format) rather than a full real-time scheduling integration. Submissions are sent to the atelier team for confirmation via email. This keeps the system simple while still reducing friction for clients who prefer scheduled interactions over spontaneous form submissions.
+4.6.3 FAQ Section
+The FAQ section addresses the four primary concerns identified in audience research: stone authenticity, build quality, brand trust, and after-sales service. Questions are presented in an accordion format with concise, confident answers that reinforce the brand’s expertise and transparency. Each answer includes a soft CTA to the consultation form for visitors who want personalized responses.
+4.7 Shared Components
+Several components appear across all pages and must be designed as reusable, consistent elements. These shared components form the visual vocabulary of the website and ensure that the luxury experience is maintained regardless of which page the visitor is on.
+Component	Description	Behavior
+Header	Logo, navigation, language switcher	Sticky on scroll, transparent on hero, solid on scroll
+Footer	Full sitemap, contact, social, legal	Consistent across all pages
+Language Switcher	FA / AR / EN toggle	Preserves current page context
+Consultation CTA	Matte gold button	Present on every page, contextually labeled
+WhatsApp Chat	Floating button, bottom-right	Click-to-chat with pre-filled greeting
+Social Links	Instagram, WhatsApp, Telegram	Footer + contact page
+5. User Journeys
+5.1 Primary Journey: Discovery to Consultation
+This is the most critical user journey and the primary measure of the MVP’s success. A visitor arrives at the site through Instagram, a Google search, or a personal referral. The homepage hero immediately communicates luxury and craftsmanship. The visitor scrolls through the brand story teaser, feels an emotional connection, and then encounters the featured collection. A particular piece catches their eye. They click through to the product page, where the editorial presentation and detailed imagery deepen their interest. They notice the “Inquire About This Piece” button but are not yet ready to commit. They navigate to the Bespoke page to understand the custom process. The clear 4-step timeline reassures them. They scroll to the “Start Your Commission” CTA and click. The consultation form opens with the product type pre-selected. They fill in their details and submit. The atelier team receives the inquiry and initiates contact within 24 hours.
+Key metrics: Form submission rate, Time from first visit to form submission, Drop-off points at each stage.
+5.2 Secondary Journey: Research to Trust
+A more cautious visitor arrives at the site with specific concerns about authenticity and quality. Rather than browsing products, they navigate directly to the About page to understand who is behind the brand. They read the founder’s story, view the atelier photos, and check the certifications section. Still not fully convinced, they visit the Journal and read an article about gemstone authentication. The article demonstrates deep expertise and builds confidence. They then check the FAQ for answers about return policies and guarantees. Feeling reassured, they notice the WhatsApp chat button and initiate a casual conversation with a quick question. The responsive, knowledgeable reply they receive converts them from a researcher into a potential client, and they schedule a phone consultation through the Contact page.
+5.3 Tertiary Journey: Direct Contact
+A referred visitor arrives at the site already predisposed to trust the brand, having been recommended by a friend or associate. They may have seen the brand on Instagram and already have a general idea of the style. They quickly browse the Collections page to verify quality and taste alignment, then navigate directly to the Contact page. They prefer a scheduled interaction and use the appointment booking feature to reserve a video consultation slot. This journey is the shortest but also the most conversion-prone, as the visitor arrives with high intent. The site’s role here is simply to facilitate the connection smoothly and confirm the brand’s professionalism through the booking experience itself.
+5.4 Mobile-Specific Journey
+Given that a significant portion of traffic will arrive from Instagram (a mobile-first platform), the mobile journey must be carefully optimized. A mobile visitor arriving from an Instagram post lands on the homepage with a simplified hero section featuring a striking image and a single CTA. Navigation collapses into a full-screen overlay. Product images are stacked vertically in a full-width format optimized for swipe browsing. The consultation form is redesigned for mobile input with large touch targets, a country code auto-selector, and a minimal field count to reduce abandonment. The WhatsApp floating button is especially prominent on mobile, as it represents the lowest-friction conversion path for mobile users who are already accustomed to messaging as a primary communication channel.
+5.5 Multilingual Journey
+Each language version must feel native, not translated. A Persian-speaking visitor should experience the same emotional journey as an English-speaking one, but with cultural nuances adapted for their context. The language switcher is always accessible from the header, and switching languages preserves the current page. The default language is determined by browser settings, with a manual override always available. URL structure includes the language prefix to support sharing and SEO. Content is localized, not merely translated: product descriptions may emphasize different aspects, testimonials may feature clients from relevant markets, and the Journal may include region-specific articles. The consultation form adapts its field labels, validation messages, and country dropdown defaults based on the selected language.
+6. Content Requirements
+6.1 Content Matrix
+The following matrix identifies every content element required for the MVP launch, its current status, and the responsible party. Content marked as “To Be Created” requires professional copywriting in all three languages, with Persian as the reference language and Arabic and English versions produced through localization rather than direct translation.
+Content Element	Page	Status	Languages	Owner
+Brand Story (Long-form)	About	To Be Created	FA, AR, EN	Brand + Copywriter
+Artisan Biography	About	To Be Created	FA, AR, EN	Brand + Copywriter
+Atelier Description	About	To Be Created	FA, AR, EN	Brand
+Collection Descriptions (2-4)	Collections	To Be Created	FA, AR, EN	Brand + Copywriter
+Product Descriptions (20-30)	Products	To Be Created	FA, AR, EN	Brand + Copywriter
+Bespoke Process Narrative	Bespoke	To Be Created	FA, AR, EN	Brand + Copywriter
+Case Studies (3-4)	Bespoke	To Be Created	FA, AR, EN	Brand
+Journal Articles (5 initial)	Journal	To Be Created	FA, AR, EN	Copywriter
+Testimonials (5-8)	Home, About	Available	FA primarily	Brand
+FAQ Content (10-15)	Contact	To Be Created	FA, AR, EN	Brand
+Product Photography (20-30)	All	Available	Visual	Photographer
+Process Video (1-2)	Home, Bespoke	To Be Produced	Visual	Videographer
+Certification Images	About	Available	Visual	Brand
+
+6.2 Copywriting Standards
+All written content must adhere to a luxury editorial tone that balances warmth with authority. The writing should feel like a conversation with a knowledgeable, passionate artisan — never salesy, never generic, and never rushed. Each piece of copy should serve either an emotional purpose (building connection, trust, desire) or a functional purpose (explaining process, answering questions, guiding action). The best copy accomplishes both simultaneously.
+Persian copy should use modern, elegant language that avoids both excessively formal register and casual colloquialisms. The tone should feel natural to an educated, affluent Persian speaker. Arabic copy should be tailored for Gulf Arabic speakers specifically, reflecting the cultural norms and expectations of the UAE, Qatar, and Oman markets. English copy should follow British luxury conventions, which emphasize understatement and heritage over American-style directness and enthusiasm.
+Product descriptions should be poetic and evocative rather than purely descriptive. Instead of “18K gold ring with 0.5ct diamond,” the copy might read: “A whisper of gold cradles a single, luminous diamond — chosen for its exceptional fire and set by hand in our atelier.” Technical specifications (metal, stone, carat weight) should be available but presented as secondary information, not the primary narrative.
+6.3 Visual Asset Requirements
+The photography style follows the “Gallery Exhibition” approach: products are presented against neutral, dark backgrounds (deep black or charcoal) with controlled lighting that highlights texture, reflection, and detail. This approach aligns with the brand references (Cartier, Van Cleef & Arpels, Boucheron) and supports the luxury editorial minimalist visual direction. Every image must be shot in high resolution suitable for full-viewport display on desktop and must have vertical crop variants for mobile presentation.
+Asset Type	Quantity	Specifications	Status
+Product Hero Images	20-30	Min 2400x1600px, neutral dark bg	Available
+Product Detail/Macro Shots	60-90 (3 per product)	Min 1600x1200px, extreme close-up	Available
+Atelier/Workshop Photos	5-8	Min 2400x1600px, ambient lighting	To Be Produced
+Artisan Portrait	1-2	Min 2400x1600px, editorial style	To Be Produced
+Process Video	1-2 clips (30-60s)	4K, loopable, no audio needed	To Be Produced
+Mobile Crop Variants	All above	9:16 ratio, repositioned focus	To Be Produced
+6.4 Multilingual Content Strategy
+Content localization goes beyond translation. Each language version must feel as though it was originally written in that language, with cultural references, idioms, and emotional appeals tailored to the target audience. The Persian version serves as the reference language, but this does not mean the Arabic and English versions are subordinate — each must stand on its own as a premium brand experience.
+Three specific localization considerations apply. First, imagery selection may vary by market: the Persian version might feature more traditional design references, while the Arabic version might emphasize the exclusivity and prestige aspects that resonate strongly in Gulf markets. Second, testimonials should feature clients from the relevant market when possible, as social proof is most effective when the source is relatable. Third, the consultation form’s budget ranges should be displayed in a currency appropriate to the visitor’s detected region, or presented as descriptive ranges rather than specific numbers.
+7. Visual Direction & Design System
+7.1 Visual Style Definition
+The visual direction is defined as Luxury Editorial Minimalism — a synthesis of three aesthetic traditions. Luxury Editorial contributes the use of large-format imagery, refined typography, and storytelling-driven layouts. Minimalism contributes the generous white space, restrained color palette, and focus on essential elements. Contemporary Craftsmanship contributes the warmth, texture, and human touch that prevent the minimalism from feeling sterile or corporate. The result should feel like entering a private gallery where each piece is given room to breathe and command attention.
+7.2 Color Palette
+Role	Color Name	Hex Value	Usage
+Primary Background	Deep Black	#0A0A0A	Hero sections, page backgrounds
+Primary Accent	Matte Gold	#C9A84C	CTA buttons, decorative lines, highlights
+Secondary Background	Light Ivory	#FAF8F2	Content sections, alternating backgrounds
+Secondary Accent	Stone Gray	#8A8580	Secondary text, borders, dividers
+Tertiary Accent	Bronze	#8B6F47	Hover states, subtle accents
+Primary Text (Dark BG)	White	#FFFFFF	Headlines on dark backgrounds
+Primary Text (Light BG)	Charcoal	#1A1A1A	Body text on light backgrounds
+Secondary Text	Warm Gray	#6B6560	Captions, metadata, timestamps
+7.3 Typography System
+Typography is the backbone of the luxury editorial aesthetic. The type system must work across three scripts (Latin, Arabic, Persian) while maintaining visual consistency and hierarchy. The primary Latin typeface should be a modern serif (such as Cormorant Garamond or Playfair Display) for headings and an elegant sans-serif (such as Outfit or Inter) for body text. The Arabic and Persian typeface should be a modern, clean design (such as IranSans, Vazirmatn, or Noto Sans Arabic) that complements the Latin faces in weight and proportion. Each language must define its own typographic scale while maintaining the same visual hierarchy and rhythm.
+Element	Latin Font	Arabic/Persian Font	Size Range	Weight
+H1 / Page Title	Serif (Display)	IranSans Bold	36-48px	Bold (700)
+H2 / Section Title	Serif (Display)	IranSans SemiBold	28-36px	SemiBold (600)
+H3 / Subsection	Serif (Display)	IranSans Medium	22-28px	Medium (500)
+Body Text	Sans-Serif	Vazirmatn Regular	16-18px	Regular (400)
+Caption / Meta	Sans-Serif	Vazirmatn Light	12-14px	Light (300)
+CTA Button	Sans-Serif	IranSans Medium	14-16px	Medium (500)
+Navigation	Sans-Serif	IranSans Medium	14px	Medium (500)
+7.4 Spacing & Layout Grid
+The layout follows a 12-column grid on desktop with generous gutters (32px minimum). Content width is constrained to a maximum of 1440px, with key content areas (product images, editorial text) further constrained to 960-1100px for optimal reading width. Vertical spacing between sections is substantial (80-120px) to create the breathing room that defines luxury editorial design. On mobile, the grid collapses to a single column with full-bleed imagery and 24px horizontal padding for text content.
+7.5 Imagery Guidelines
+All images must follow the Gallery Exhibition standard: dark neutral backgrounds, controlled lighting, and focus on craftsmanship detail. Products should never appear on models in the MVP phase (this is a future consideration). Images should be shot at consistent aspect ratios to maintain grid alignment: 3:2 for product hero shots, 1:1 for detail crops, and 16:9 for process/atmosphere images. Post-processing should be minimal and consistent across the entire catalog, using warm shadows and cool highlights to create depth and dimension without altering the natural appearance of metals and stones.
+7.6 Animation & Interaction
+Interactions should be subtle and refined, never flashy or distracting. Page transitions use gentle fade effects (300-400ms). Image hover states reveal additional detail or a slight zoom (1.02x scale, 400ms ease). Scroll-triggered animations are used sparingly for section reveals, with elements fading in and shifting upward by 20px over 600ms. The consultation CTA uses a subtle gold shimmer effect on hover. Mobile interactions prioritize responsiveness and ease of use over decorative animation. All animations respect the “prefers-reduced-motion” accessibility setting.
+8. Technical Architecture
+8.1 Technology Stack
+The MVP is built on a modern headless architecture that separates content management from presentation, enabling future scalability without fundamental restructuring. The frontend uses Next.js with App Router for server-side rendering, static generation, and optimal performance. The CMS layer uses a headless CMS (recommended: Sanity or Strapi) that provides a flexible content model, real-time editing, and API-first access. This architecture supports the multilingual requirements, the editorial content model, and the future e-commerce integration without requiring a complete rebuild.
+Layer	Technology	Rationale
+Frontend Framework	Next.js 14+ (App Router)	SSR/SSG, i18n routing, image optimization
+Styling	Tailwind CSS	Rapid prototyping, consistent design tokens
+CMS	Sanity / Strapi (Headless)	Flexible content model, API-first, real-time editing
+Hosting	Vercel / AWS	Global CDN, edge rendering, scalability
+Analytics	Google Analytics 4 + Hotjar	Conversion tracking, behavior analysis
+Form Handling	Custom API + Email	Consultation form submissions to email + CRM-ready storage
+Image Delivery	Next.js Image + CDN	Automatic optimization, WebP/AVIF, lazy loading
+Language Routing	Next.js i18n	Path-based language routing (/fa, /ar, /en)
+8.2 RTL Support Architecture
+Supporting both RTL (Persian, Arabic) and LTR (English) writing directions is a fundamental architectural requirement, not a feature to be added later. The system uses CSS logical properties (margin-inline-start, padding-inline-end) throughout the codebase, ensuring that layout direction is controlled by a single dir attribute on the HTML element. Next.js i18n routing automatically sets the dir attribute based on the current locale. All components are built and tested in both directions from the start, with dedicated visual QA for RTL layouts. Typography stacks include both LTR and RTL font families, with the appropriate face applied based on the current language context.
+8.3 Content Model
+The headless CMS content model is designed to support the MVP’s page structure while accommodating future expansion. Each content type includes localized fields for all three languages, with the Persian version as the default. The model supports rich text editing with embedded images, flexible section ordering on pages, and relationship linking between products, collections, and journal articles.
+Content Type	Key Fields	Relationships
+Collection	Title, Description, Hero Image, Featured	Has many Products
+Product	Title, Description, Images[], Metal, Stone, Type, Collection	Belongs to Collection
+Journal Article	Title, Content, Category, Featured Image, Date	Standalone
+Testimonial	Quote, Client Name, Location, Product Type	Optional link to Product
+FAQ Item	Question, Answer, Category	Standalone
+Page Content	Title, Sections[], SEO Meta	Standalone
+Site Settings	Contact Info, Social Links, Translations	Global
+8.4 Performance Requirements
+Performance is critical for both user experience and SEO, particularly in markets with variable internet connectivity (Iran). The MVP must meet the following performance targets: Largest Contentful Paint (LCP) under 2.5 seconds, First Input Delay (FID) under 100ms, Cumulative Layout Shift (CLS) under 0.1, and a Lighthouse performance score above 90 for all language versions. These targets are achieved through server-side rendering for initial page loads, static generation for content pages, aggressive image optimization with Next.js Image, and strategic code splitting to minimize JavaScript bundle size.
+8.5 SEO Strategy
+Each language version has its own set of meta titles, descriptions, and Open Graph tags, all managed through the CMS. URL structures include the language prefix for clear indexing. Structured data (Schema.org) is implemented for products, articles, and the business itself. Sitemaps are generated per language and submitted to search engines. For the Persian market, additional considerations include compatibility with Persian search engines and directories. For the Gulf markets, local business listings and Arabic SEO best practices are applied.
+9. Future Scalability Considerations
+9.1 Phase 2: E-Commerce Integration (12-18 Months)
+The most significant future addition is e-commerce functionality, planned for 12-18 months post-launch. The headless CMS architecture is specifically designed to accommodate this transition. When e-commerce is implemented, the existing product content model extends naturally with price, inventory, and variant fields. A commerce layer (such as Shopify Storefront API, Medusa, or Saleor) integrates alongside the CMS, using the same product slugs and content for consistency. The product detail page, which in the MVP shows “Inquire About This Piece,” evolves to include an “Add to Bag” option alongside the inquiry option for custom pieces. The consultation form remains for bespoke commissions, creating a dual-path experience: buy ready pieces online, or commission a custom piece through consultation.
+Critical architectural preparations for Phase 2 include: ensuring the product content model uses unique slugs that can be shared between CMS and commerce platforms; building the frontend product page component with extensibility hooks for future cart and checkout integration; implementing user authentication infrastructure that can be activated when needed; and designing the database schema to accommodate order, cart, and customer entities without migration.
+9.2 Phase 2: User Account System
+User accounts enable personalized experiences and are essential for e-commerce. The account system includes: order tracking for online purchases, saved designs and wishlists, consultation history, and personalized recommendations. The authentication system should support email/password and social login (Google, Instagram), with multi-language onboarding flows. Privacy considerations are paramount, particularly for GDPR compliance in European markets.
+9.3 Phase 3: Ring Configurator
+An online ring configurator allows visitors to interactively design their custom ring by selecting metal type, stone type, stone shape, setting style, and band profile. This tool serves both as a conversion mechanism and as a brand experience that reinforces the bespoke positioning. The configurator should be built as a standalone React component that integrates into the Bespoke page, with the user’s configuration passed to the consultation form as a starting point for the custom commission conversation. Before investing in this feature, however, the MVP data should validate that visitors actually want an online design tool rather than prefer the personal consultation experience.
+9.4 Scalable Content Architecture
+The content model must support growth without restructuring. Specific scalability provisions include: support for seasonal collections that can be tagged and filtered independently of the permanent collection; the ability to add new product types (earrings, brooches, cufflinks) without schema changes; a flexible page builder that allows the marketing team to create landing pages for campaigns, exhibitions, or collaborations without developer involvement; and a tagging system that enables content relationships beyond the basic collection-product hierarchy (for example, linking all rose gold pieces across collections, or all pieces featuring sapphires).
+9.5 Market Expansion
+While the MVP targets three languages, the architecture should support adding new languages with minimal friction. The i18n system uses standard translation file formats (JSON) that can be extended for new locales. The CMS content model already includes localized fields per language, so adding a new language requires adding a new locale in the CMS and creating the translation files. Future markets under consideration include Turkey (Turkish), Russia (Russian), and China (Mandarin), each with their own typography, cultural, and regulatory considerations.
+10. Implementation Roadmap
+10.1 Timeline Overview
+The total MVP development timeline is 10-12 weeks, divided into four phases. This timeline assumes that content production (copywriting, photography, videography) runs in parallel with development and is ready for integration by Week 7. The timeline is aggressive but achievable given the scope and the headless architecture approach, which allows frontend and CMS setup to proceed concurrently.
+Phase	Duration	Key Deliverables
+Phase 1: Foundation	Weeks 1-2	Project setup, CMS configuration, design system, content model
+Phase 2: Core Pages	Weeks 3-6	Homepage, About, Collections, Product pages, Bespoke page
+Phase 3: Content & Integration	Weeks 7-9	Journal, Contact, FAQ, form integration, content population
+Phase 4: QA & Launch	Weeks 10-12	Cross-browser/RTL testing, performance optimization, soft launch
+
+10.2 Phase 1: Foundation (Weeks 1-2)
+Phase 1 establishes the technical foundation and visual language. It includes initializing the Next.js project with App Router, configuring the headless CMS with all content types and localized fields, building the design system (colors, typography, spacing, shared components), implementing the i18n routing structure with RTL/LTR support, and creating the content model in the CMS. The deliverable at the end of Phase 1 is a working development environment with a component library, a configured CMS with test content, and a deployed staging environment.
+Task	Duration	Dependencies
+Project initialization (Next.js, Tailwind, CMS)	2 days	—
+Design system implementation	3 days	Brand guidelines
+CMS content model & schema	2 days	Sitemap structure
+i18n routing & RTL foundation	2 days	—
+Shared components (Header, Footer, CTAs)	3 days	Design system
+10.3 Phase 2: Core Pages (Weeks 3-6)
+Phase 2 builds the primary page templates and implements the visual design. Pages are built as server components with CMS-driven content, ensuring that the marketing team can update content without developer involvement after launch. Each page is built in all three language versions simultaneously to catch RTL issues early. The deliverable is a fully navigable site with working pages, placeholder content, and functional language switching.
+Task	Duration	Dependencies
+Homepage (all sections)	5 days	Design system, hero assets
+About page (3 sub-pages)	4 days	Atelier photos, artisan bio
+Collections listing page	3 days	CMS product model
+Individual product page template	3 days	Product photography
+Bespoke page (process + CTA)	3 days	Process video/assets
+RTL visual QA & adjustments	2 days	All pages above
+10.4 Phase 3: Content & Integration (Weeks 7-9)
+Phase 3 completes the remaining pages and integrates all functional elements. The consultation form is connected to the backend, the appointment booking system is implemented, the journal page and article template are built, and all content is populated in the CMS. This phase also includes implementing analytics tracking, WhatsApp chat integration, and SEO meta tags. The deliverable is a complete, content-populated site ready for testing.
+Task	Duration	Dependencies
+Journal page + article template	3 days	CMS article model
+Contact page (form + booking + FAQ)	4 days	Form backend
+Consultation form integration	2 days	Email/CRM setup
+Content population (all languages)	4 days	Final copy & images
+Analytics, WhatsApp, SEO setup	2 days	Accounts configured
+10.5 Phase 4: QA & Launch (Weeks 10-12)
+Phase 4 is dedicated to quality assurance, performance optimization, and launch preparation. Testing covers cross-browser compatibility (Chrome, Safari, Firefox, Edge), device testing (desktop, tablet, mobile), RTL/LTR accuracy in all three languages, form submission flows, performance optimization, and accessibility compliance. A soft launch to a limited audience precedes the public launch by one week, allowing for final adjustments based on real user feedback.
+Task	Duration	Dependencies
+Cross-browser & device testing	3 days	Complete site
+RTL/LTR comprehensive QA	2 days	All language versions
+Performance optimization	2 days	QA results
+Accessibility audit & fixes	2 days	QA results
+Soft launch (limited audience)	1 week	QA complete
+Public launch	1 day	Soft launch feedback addressed
+11. Risk Analysis & Mitigation
+11.1 Critical Risks
+The following risks have been identified through the discovery process and must be actively managed throughout the project lifecycle. Each risk is assessed for probability and impact, with specific mitigation strategies defined.
+Risk	Probability	Impact	Mitigation
+RTL typography inconsistencies	High	High	Build and test RTL from Day 1; dedicated RTL QA phase
+Content production delays	Medium	High	Parallel content timeline; placeholder content strategy
+3-language translation quality	Medium	High	Professional native copywriters; review cycles per language
+Performance in Iran (network)	Medium	Medium	Aggressive image optimization; CDN with Iran-friendly routes
+Timeline pressure (10-12 weeks)	Medium	Medium	Clear scope boundaries; content-first approach; phased delivery
+GDPR compliance gaps	Low	High	Legal review before launch; cookie consent; privacy policy
+Server hosting jurisdiction	Medium	Medium	Host in EU or UAE; .com domain; Iran CDN layer
+
+11.2 Risk Mitigation Details
+RTL Typography: The most significant technical risk is ensuring that the Persian and Arabic text renders beautifully and consistently across browsers and devices. This requires selecting web fonts with comprehensive glyph coverage, testing every component in RTL mode from the first day of development, and conducting dedicated RTL QA with native speakers. The mitigation strategy includes creating a typography test page that displays all text styles in all three languages, which is verified at every sprint review.
+Content Production: Content is the single largest dependency for the MVP. If professional copywriting in three languages is delayed, the entire launch timeline is at risk. The mitigation strategy involves establishing a parallel content production timeline that begins in Week 1, with draft content available for integration by Week 5 and final content by Week 7. A fallback strategy uses high-quality placeholder content that can be replaced post-launch without structural changes.
+Translation Quality: Poor translations would undermine the luxury positioning irreparably. The mitigation strategy involves hiring professional native-speaker copywriters for each language (not translators), conducting review cycles with the brand team, and implementing a content approval workflow in the CMS that requires sign-off from a native speaker before publication.
+Network Performance: Internet connectivity in Iran is variable and often slow, with additional latency from filtering and routing. The mitigation strategy includes aggressive image optimization (serving WebP/AVIF with JPEG fallback), minimizing JavaScript bundle size, using a CDN with routing optimized for Iranian traffic, and implementing progressive image loading with blur-up placeholders. Performance testing should include simulated Iranian network conditions.
+11.3 Assumptions Requiring Validation
+The following assumptions from the discovery phase require validation during the MVP development and post-launch period. Each assumption has been classified by its validation urgency and the consequences of it being incorrect.
+Assumption	Validation Timing	Consequence if Wrong
+Luxury editorial minimalist style is correct	Before design (Week 1-2)	Complete visual redesign required
+Brand name displayed in Latin across all versions	Before design (Week 1-2)	Header and navigation redesign
+Tagline remains English-only	Before design (Week 1-2)	Hero section layout adjustment
+Logo is typographic with Latin characters	Before design (Week 1-2)	Full visual system rework
+Photography style: dark neutral backgrounds	Before design (Week 1-2)	Grid and layout system redesign
+Consultation form is primary conversion	During MVP (Week 5-8)	CTA strategy adjustment
+Persian represents 60% of traffic	Post-launch (Month 2-3)	Resource reallocation
+20-30 products at launch	Before design (Week 1-2)	Navigation and CMS structure changes
+No image upload needed in consultation form	During MVP (Week 5-8)	Add upload field to form
+E-commerce integration in 12-18 months	Post-launch (Month 6+)	Architecture preparation sufficient
+
